@@ -1,0 +1,20 @@
+import React from 'react'
+
+const CartReducer = (state,action) => {
+    switch(action.type){
+        case "Add":
+            return [...state,action.title]
+
+        case "Remove":
+
+        case "Increase":
+
+        case "Decrease":
+
+        default:
+            state;
+    }
+  
+}
+
+export default CartReducer
